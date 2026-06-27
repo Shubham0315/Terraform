@@ -7,7 +7,7 @@ module "ec2_instance" {
   version = "~> 5.0"
 
   name = "shubham-ec2"
-  instance_tupe = "t2.micro"
+  instance_type = "t2.micro"
   ami = "ami-0c55b159cbfafe1f0"
 
   key_name = "shubham-keyValue"

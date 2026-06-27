@@ -1,5 +1,3 @@
-
-
 module "lambda-function" {
   source = "terraform-aws-modules/lambda/aws"
   version = "~> 6.0"
@@ -11,7 +9,7 @@ module "lambda-function" {
 
   source_path = "./src"
 
-  envoironment_variables = {
+  environment_variables = {
     ENV = "dev"
   }
 
@@ -19,6 +17,4 @@ module "lambda-function" {
     Owner = "DevOps"
     Environment = "Dev"
   }
-}
-
 }
